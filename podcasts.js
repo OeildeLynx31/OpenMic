@@ -1,11 +1,11 @@
 podcasts = [
     {
-        "title": "1er podcast",
+        "title": "Le réalisme dans la pop-culture",
         "id": "podcast1",
         "prof": "M. BESSEYRE",
         "matiere": "histoire-géo",
         "description": "Un podcast passionnant à propos de...",
-        "sujet": "",
+        "sujet": "Les films et jeux vidéo sont-ils historiquement réalistes ?",
         "tags": "#culture-pop #films"
     },
     {
