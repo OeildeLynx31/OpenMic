@@ -94,6 +94,7 @@ page {
         border-radius: 15px;
         padding: 20px 30px;
         margin: auto;
+        min-width: min-content;
     }
 
     a {
