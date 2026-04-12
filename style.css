@@ -23,7 +23,7 @@ body {
 header {
     background: var(--bleu);
     color: white;
-    padding: 20px;
+    padding: 1.1rem 2rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -33,7 +33,7 @@ header h1 {
     margin: 0;
     text-shadow: 0.2rem 0.2rem var(--orange);
     font-size: 2.5rem;
-    font-family: "Bigshot One";
+    font-family: "Bigshot One", sans-serif;
 }
 
 /* NAV */
@@ -84,6 +84,7 @@ page {
     flex-wrap: wrap;
     background-color: #f3f5f8;
     padding: 2rem 0 2rem 0;
+    min-height: calc(100vh - 14.1rem);
 
     .section {
         width: 70%;
@@ -145,8 +146,8 @@ hr {
 
 .card h3 {
     margin-top: 0;
-    font-family: 'Zen Antique';
-    font-size: 1.5rem;
+    font-family: 'oranienbaum', 'Times New Roman', Times, serif;
+    font-size: 1.7rem;
 }
 
 audio {
@@ -177,6 +178,7 @@ input, textarea {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    outline-color: #e28c67!important;
 }
 
 button.submit {
@@ -194,7 +196,7 @@ button.submit:hover {
 /* FOOTER */
 footer {
     text-align: center;
-    padding: 20px;
+    padding: 1rem;
     background: var(--bleu);
     color: white;
 }

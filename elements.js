@@ -1,9 +1,12 @@
-document.getElementsByTagName("header")[0].innerHTML = `
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bigshot+One&family=Oranienbaum&family=Zen+Antique+Soft&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+document.head.innerHTML += `
+    <link href="https://fonts.cdnfonts.com/css/bigshot-one" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/oranienbaum" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/zen-antique" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/playfair-display" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/dm-sans" rel="stylesheet">
+    `
 
+document.getElementsByTagName("header")[0].innerHTML = `
     <h1>OpenMic</h1>
     <nav>
         <a href="index.html">Accueil</a>
