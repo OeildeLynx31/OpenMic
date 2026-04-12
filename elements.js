@@ -28,7 +28,7 @@ function getPodcastFor(podcast, short) {
             <p>${podcast.sujet}</p>
             <p>${short?(podcast.description.slice(0, 50) + "... <a href='podcasts.html'>Voir plus</a>"):podcast.description}</p>
             <audio controls>
-                <source src="${podcast.id}.mp3" type="audio/mpeg">
+                <source src="audio/${podcast.id}.mp3" type="audio/mpeg">
             </audio>
             <p>avec <a href="about.html">${podcast.prof}</a>, professeur de ${podcast.matiere}.</p>
             <p class="tags">${podcast.tags}</p>
