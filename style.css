@@ -220,14 +220,14 @@ footer {
 
 
 .team-grid {
-display: flex;
-    gap: 2rem;
+    display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
 }
 
 .team-card {
     text-align: center;
+    flex: 1 200px;
     p {
         color: #606060;
     }
@@ -245,6 +245,7 @@ display: flex;
     font-size: 1.5rem;
     font-style: italic;
     color: #fff;
+    font-weight: bolder;
 }
 
 
