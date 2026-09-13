@@ -71,3 +71,7 @@ profs = [
         "matiere": "physique-chimie",
     }
 ]
+
+credits = "© 2026 OpenMic - Podcast Lycéen"
+
+siteClosed = false

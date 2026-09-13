@@ -17,7 +17,7 @@ document.getElementsByTagName("header")[0].innerHTML = `
 `
 
 document.getElementsByTagName("footer")[0].innerHTML = `
-    <p>© 2026 OpenMic - Podcast Lycéen</p>
+    <p>${credits}</p>
 `
 
 
@@ -80,6 +80,17 @@ if (document.getElementsByClassName("team-grid")[0]) {
         </div>
         `
     })
+}
+
+if (siteClosed) {
+    console.log('check')
+    document.body.innerHTML = `
+    <div id="closed">
+    <h1 class="icon">OpenMic</h1>
+    <h2>Site fermé</h2>
+    </div>
+    <div id="floating-credits">${credits}</div>
+    `
 }
 
 
